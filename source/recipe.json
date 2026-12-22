@@ -1,0 +1,178 @@
+{
+    "about": "barbie can: a six-voice synth engine after a 1982 polysynth (one DCO a voice turning from pulse to saw, a sub square and noise, a high-pass, a resonant four-pole filter with its own envelope, a chorus I, II and I+II with its line's filters) and ways to break it: a wave folder after the filter swept by its envelope, phase distortion turning into a sync-like resonant wave, resonance that drives the filter, a stereo CMOS-like clip after the chorus, each note its own place left to right (pan), and the barbi page: vintage (each voice its own), drops and snags (the whole sound falling away or its pitch catching, as a worn tape does) and dice (each note its own envelope times). In the unit's own list of engines (shift and T1 on a synth sound). The unit's own amplitude envelope, play modes, glide, effect and LFOs work on it. Three pages, picked with the blue knob's click: brut (osc, sub, filter, hpf on the unit's knobs; pwm, noise, res, env with shift), force (fold, phase, cmos, pan) and barbi (vintage, drops, snags, dice), the last two more values. The grey click walks env shape, the red the chorus. The help key shows a page of notes. T1 shows the owner's own line drawing of the Barbican by its lake. 1,152 bytes of working memory a voice (the chorus's line). Two sounds of its own. Needs the base (level 10, more values of base 65).",
+    "name": "barbie can",
+    "version": 31,
+    "interface": 1,
+    "build": "build_r6e_barbiecan",
+    "sources": [
+        "barbie-can/barbiecan.cpp",
+        "barbie-can/barbiecan_card.s"
+    ],
+    "works_with": [],
+    "serves": [],
+    "exports": [],
+    "pictures": [],
+    "card": {
+        "level": 10,
+        "frame": "barbiecan_frame",
+        "pick": null,
+        "pictures": false,
+        "input": "barbiecan_input",
+        "folders": [],
+        "asks": [
+            {
+                "kind": "engine",
+                "name": "barbie can",
+                "stereo": true,
+                "cycles": 40000,
+                "voice_bytes": 1664,
+                "voice_align": 4,
+                "render": "barbiecan_render",
+                "reset": null,
+                "shown": "barbiecan_shown",
+                "params": [
+                    {
+                        "name": "osc",
+                        "low": 0,
+                        "high": 100,
+                        "start": 80
+                    },
+                    {
+                        "name": "sub",
+                        "low": 0,
+                        "high": 100,
+                        "start": 0
+                    },
+                    {
+                        "name": "filter",
+                        "low": 0,
+                        "high": 100,
+                        "start": 55
+                    },
+                    {
+                        "name": "hpf",
+                        "low": 0,
+                        "high": 100,
+                        "start": 0
+                    },
+                    {
+                        "name": "pwm",
+                        "low": 0,
+                        "high": 100,
+                        "start": 30
+                    },
+                    {
+                        "name": "noise",
+                        "low": 0,
+                        "high": 100,
+                        "start": 0
+                    },
+                    {
+                        "name": "res",
+                        "low": 0,
+                        "high": 100,
+                        "start": 20
+                    },
+                    {
+                        "name": "env",
+                        "low": -100,
+                        "high": 100,
+                        "start": 40
+                    }
+                ],
+                "more": [
+                    {
+                        "name": "env shape",
+                        "low": 0,
+                        "high": 3,
+                        "start": 1
+                    },
+                    {
+                        "name": "chorus",
+                        "low": 0,
+                        "high": 3,
+                        "start": 1
+                    },
+                    {
+                        "name": "kybd",
+                        "low": 0,
+                        "high": 100,
+                        "start": 60
+                    },
+                    {
+                        "name": "fold",
+                        "low": 0,
+                        "high": 100,
+                        "start": 0
+                    },
+                    {
+                        "name": "phase",
+                        "low": 0,
+                        "high": 100,
+                        "start": 0
+                    },
+                    {
+                        "name": "cmos",
+                        "low": 0,
+                        "high": 100,
+                        "start": 0
+                    },
+                    {
+                        "name": "pan",
+                        "low": 0,
+                        "high": 100,
+                        "start": 50
+                    },
+                    {
+                        "name": "range",
+                        "low": 0,
+                        "high": 2,
+                        "start": 1
+                    },
+                    {
+                        "name": "vintage",
+                        "low": 0,
+                        "high": 100,
+                        "start": 20
+                    },
+                    {
+                        "name": "drops",
+                        "low": 0,
+                        "high": 100,
+                        "start": 0
+                    },
+                    {
+                        "name": "snags",
+                        "low": 0,
+                        "high": 100,
+                        "start": 0
+                    },
+                    {
+                        "name": "dice",
+                        "low": 0,
+                        "high": 100,
+                        "start": 0
+                    }
+                ],
+                "sounds": [
+                    {
+                        "name": "frobisher pad",
+                        "file": "frobisher_pad.json"
+                    },
+                    {
+                        "name": "lake bass",
+                        "file": "lake_bass.json"
+                    },
+                    {
+                        "name": "cracks",
+                        "file": "cracks.json"
+                    }
+                ]
+            }
+        ]
+    },
+    "marks": [],
+    "named": true,
+    "sum": true,
+    "path": null
+}
